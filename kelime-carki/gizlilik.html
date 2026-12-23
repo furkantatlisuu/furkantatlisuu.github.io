@@ -34,11 +34,12 @@
 <h2>3. Kullanım istatistikleri (Google Analytics for Firebase)</h2>
 <p>Oyuncuların hangi bölümde zorlandığını ve oyunu nerede bıraktığını görmek için Google Analytics for Firebase kullanılır. Toplanan veriler:</p>
 <ul>
-  <li>Oyun içi olaylar: bölüm başlangıcı ve bitişi, ulaşılan bölüm, öğretici rehberin tamamlanması, ipucu kullanımı, Atasözü ve Deyim modunda bölüm başlangıcı ve bitişi, Günün Bulmacası başlangıcı ve bitişi (süre ve ipucu sayısı), kelime anlamı ve Sözlüğüm görüntüleme, ödüllü reklam izlenmesi, geçiş reklamının açılması ve kapanması, bölümün internetsiz oynanması, uygulama içi satın alma (ürün ve fiyat)</li>
+  <li>Oyun içi olaylar: bölüm başlangıcı ve bitişi, ulaşılan bölüm, öğretici rehberin tamamlanması, ipucu kullanımı, Atasözü ve Deyim modunda bölüm başlangıcı ve bitişi, Günün Bulmacası başlangıcı ve bitişi (süre ve ipucu sayısı), kelime anlamı ve Sözlüğüm görüntüleme, ödüllü reklam izlenmesi, geçiş reklamının açılması ve kapanması, reklamın yüklenememesi, gösterilen reklamın tahmini geliri, bölümün internetsiz oynanması, bölümde geçen süre ve yarım bırakılması, ana ekrandan oyuna başlama, bildirim izninin sonucu, uygulama içi satın alma (ürün ve fiyat)</li>
   <li>Uygulamanın ilk açılışı, oturumlar, uygulamanın kaldırılması</li>
   <li>Uygulama örneği kimliği, reklam kimliği, cihaz modeli, işletim sistemi sürümü, dil ve IP adresinden çıkarılan yaklaşık konum (ülke/şehir)</li>
 </ul>
 <p>Bu veriler adınızla veya e-postanızla ilişkilendirilmez, yalnızca toplu istatistik olarak görüntülenir ve Google ile ürün/reklam amaçlı paylaşım ayarları kapalıdır. Veriler Google tarafından işlenir: <a href="https://firebase.google.com/support/privacy">Firebase Gizlilik ve Güvenlik</a>.</p>
+<p>Reklam sıklığı ve puan isteğinin zamanı gibi oyun ayarları Firebase Remote Config ile internetten alınır ve iki ayar karşılaştırılabilir. Bunun için Google'a uygulama örneği kimliği, uygulama sürümü, dil, ülke ve işletim sistemi sürümü gönderilir.</p>
 
 <h2>4. Başarımlar ve sıralama (Google Play Oyunlar, Apple Game Center)</h2>
 <p>Oyundaki başarımlar, "En çok bölüm bitirenler" ve "Günün Bulmacası" sıralamaları için Android'de Google Play Oyunlar, iPhone'da Apple Game Center kullanılır. Oyun açılırken cihazınızdaki Play Oyunlar veya Game Center hesabıyla bağlanır. Hesabınız yoksa ya da girişi reddederseniz oyun aynen çalışır; yalnızca başarımlar ve sıralama kullanılamaz.</p>
@@ -101,11 +102,12 @@
 <h2>3. Usage statistics (Google Analytics for Firebase)</h2>
 <p>The App uses Google Analytics for Firebase to see which levels are hard and where players stop playing. Data collected:</p>
 <ul>
-  <li>In-game events: level start and end, level reached, tutorial completion, hint use, Proverbs and Idioms level start and end, Daily Puzzle start and finish (time and hint count), viewing word meanings and the word list ("Sözlüğüm"), rewarded ads watched, interstitial ads being opened and closed, levels played without internet, in-app purchases (product and price)</li>
+  <li>In-game events: level start and end, level reached, tutorial completion, hint use, Proverbs and Idioms level start and end, Daily Puzzle start and finish (time and hint count), viewing word meanings and the word list ("Sözlüğüm"), rewarded ads watched, interstitial ads being opened and closed, ads that fail to load, the estimated revenue of an ad shown, levels played without internet, time spent on a level and leaving it unfinished, starting from the home screen, the result of the notification permission, in-app purchases (product and price)</li>
   <li>First open, sessions and app removal</li>
   <li>App instance ID, advertising ID, device model, OS version, language and approximate location (country/city) derived from the IP address</li>
 </ul>
 <p>This data is not linked to your name or e-mail, is only viewed as aggregate statistics, and data sharing with Google for its products or advertising is turned off. It is processed by Google: <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a>.</p>
+<p>Game settings such as ad frequency and the timing of the rating request are fetched with Firebase Remote Config, and two settings may be compared. For this, the app instance ID, app version, language, country and OS version are sent to Google.</p>
 
 <h2>4. Achievements and leaderboard (Google Play Games, Apple Game Center)</h2>
 <p>The App uses Google Play Games on Android and Apple Game Center on iPhone for achievements and the "Most levels completed" and "Daily Puzzle" leaderboards. When the game starts it connects with the Play Games or Game Center account on your device. If you have no account or decline sign-in, the game works the same; only achievements and the leaderboard are unavailable.</p>
