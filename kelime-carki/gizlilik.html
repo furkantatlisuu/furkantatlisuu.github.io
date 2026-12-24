@@ -13,12 +13,12 @@
 </head>
 <body>
 <h1>Kelime Çarkı – Gizlilik Politikası</h1>
-<p class="muted">Son güncelleme: 23 Aralık 2026</p>
+<p class="muted">Son güncelleme: 24 Aralık 2026</p>
 
 <p>Bu politika, Android ve iOS (iPhone) için yayınlanan <strong>Kelime Çarkı</strong> oyununun ("Uygulama") hangi verileri nasıl işlediğini açıklar.</p>
 
 <h2>1. Bizim topladığımız veriler</h2>
-<p>Uygulama internet bağlantısı olmadan da çalışır; bağlantı reklam, sıralama ve başarımlar için kullanılır. Geliştirici olarak kendi sunucumuz yoktur; adınız, e-postanız gibi kişisel bilgileri istemiyor ve toplamıyoruz. Oyunu geliştirmek için yalnızca anonim kullanım istatistikleri toplanır (bkz. 3. bölüm). Oyun ilerlemeniz (bölüm, jeton, ayarlar) yalnızca cihazınızda saklanır. Uygulamayı silmek bu verileri de siler.</p>
+<p>Uygulama internet bağlantısı olmadan da çalışır; bağlantı reklam, sıralama ve başarımlar için kullanılır. Geliştirici olarak kendi sunucumuz yoktur; adınız, e-postanız gibi kişisel bilgileri istemiyor ve toplamıyoruz. Oyunu geliştirmek için yalnızca anonim kullanım istatistikleri ve çökme raporları toplanır (bkz. 3. bölüm). Oyun ilerlemeniz (bölüm, jeton, ayarlar) yalnızca cihazınızda saklanır. Uygulamayı silmek bu verileri de siler.</p>
 
 <h2>2. Reklamlar (Google AdMob)</h2>
 <p>Uygulama ücretsizdir ve Google AdMob reklamlarıyla desteklenir. İnternet bağlantısı olduğunda Google Mobile Ads SDK'sı reklam göstermek, ölçmek ve dolandırıcılığı önlemek için cihazınızdan şu verileri toplayabilir:</p>
@@ -31,14 +31,16 @@
 <p>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki kullanıcılardan kişiselleştirilmiş reklamlar için uygulama açılışında onay istenir. Bu tercihi istediğiniz zaman oyun içindeki <em>Ayarlar → Gizlilik ayarları</em> bölümünden değiştirebilirsiniz. Reklam kimliğinizi Android ayarlarından sıfırlayabilir veya silebilirsiniz.</p>
 <p><strong>iOS:</strong> Uygulama, reklam kimliğine (IDFA) erişmeden önce Apple'ın Uygulama Takip Şeffaflığı (ATT) penceresiyle izninizi sorar. İzin vermezseniz IDFA kullanılmaz ve kişiselleştirilmemiş reklamlar gösterilir; oyun aynen çalışır. Bu izni istediğiniz zaman iPhone <em>Ayarlar → Gizlilik ve Güvenlik → Takip</em> bölümünden değiştirebilirsiniz.</p>
 
-<h2>3. Kullanım istatistikleri (Google Analytics for Firebase)</h2>
+<h2>3. Kullanım istatistikleri ve çökme raporları (Firebase)</h2>
 <p>Oyuncuların hangi bölümde zorlandığını ve oyunu nerede bıraktığını görmek için Google Analytics for Firebase kullanılır. Toplanan veriler:</p>
 <ul>
-  <li>Oyun içi olaylar: bölüm başlangıcı ve bitişi, ulaşılan bölüm, öğretici rehberin tamamlanması, ipucu kullanımı, Atasözü ve Deyim modunda bölüm başlangıcı ve bitişi, Günün Bulmacası başlangıcı ve bitişi (süre ve ipucu sayısı), kelime anlamı ve Sözlüğüm görüntüleme, ödüllü reklam izlenmesi, geçiş reklamının açılması ve kapanması, reklamın yüklenememesi, gösterilen reklamın tahmini geliri, bölümün internetsiz oynanması, bölümde geçen süre ve yarım bırakılması, ana ekrandan oyuna başlama, bildirim izninin sonucu, uygulama içi satın alma (ürün ve fiyat)</li>
+  <li>Oyun içi olaylar: bölüm başlangıcı ve bitişi, ulaşılan bölüm, öğretici rehberin tamamlanması, ipucu kullanımı, Atasözü ve Deyim modunda bölüm başlangıcı ve bitişi, Günün Bulmacası başlangıcı ve bitişi (süre ve ipucu sayısı), kelime anlamı ve Sözlüğüm görüntüleme, ödüllü reklam izlenmesi, geçiş reklamının açılması ve kapanması, reklamın istenmesi, yüklenememesi, gösterilen reklamın tahmini geliri, bölümün internetsiz oynanması, bölümde geçen süre ve yarım bırakılması, ana ekrandan oyuna başlama, bildirim izninin sonucu, puan penceresinin istenmesi, diğer oyunlarımızın kartının görülmesi ve karta dokunulması, uygulama içi satın alma (ürün, fiyat ve sonuç)</li>
   <li>Uygulamanın ilk açılışı, oturumlar, uygulamanın kaldırılması</li>
   <li>Uygulama örneği kimliği, reklam kimliği, cihaz modeli, işletim sistemi sürümü, dil ve IP adresinden çıkarılan yaklaşık konum (ülke/şehir)</li>
 </ul>
 <p>Bu veriler adınızla veya e-postanızla ilişkilendirilmez, yalnızca toplu istatistik olarak görüntülenir ve Google ile ürün/reklam amaçlı paylaşım ayarları kapalıdır. Veriler Google tarafından işlenir: <a href="https://firebase.google.com/support/privacy">Firebase Gizlilik ve Güvenlik</a>.</p>
+<p><strong>Çökme raporları (Firebase Crashlytics):</strong> Oyun çökerse ya da beklenmeyen bir hata olursa nedenini bulup düzeltebilmek için bir rapor gönderilir. Raporda hatanın teknik kaydı ve zamanı, oyunun sürümü, cihaz modeli, işletim sistemi sürümü, cihazın boş bellek ve depolama durumu ve rastgele üretilen kurulum kimlikleri bulunur; adınız, e-postanız ya da oyun ilerlemeniz bulunmaz. Google bu raporları 90 gün saklar, sonra silmeye başlar.</p>
+<p><strong>İzniniz:</strong> Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de kullanım istatistikleri ve çökme raporları yalnızca onay formunda izin verirseniz toplanır; form yanıtlanmadan önce Firebase yalnızca uygulamanın ilk açılışını ve oturumu kaydedebilir. Diğer ülkelerde varsayılan olarak toplanır.</p>
 <p>Reklam sıklığı ve puan isteğinin zamanı gibi oyun ayarları Firebase Remote Config ile internetten alınır ve iki ayar karşılaştırılabilir. Bunun için Google'a uygulama örneği kimliği, uygulama sürümü, dil, ülke ve işletim sistemi sürümü gönderilir.</p>
 
 <h2>4. Başarımlar ve sıralama (Google Play Oyunlar, Apple Game Center)</h2>
@@ -65,9 +67,9 @@
 <h2>7. KVKK ve GDPR kapsamında haklarınız</h2>
 <p><strong>Veri sorumlusu:</strong> Fevzi Furkan Tatlısu (bireysel geliştirici), Kayseri, Türkiye. Bu bölüm 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi ve AB Genel Veri Koruma Tüzüğü (GDPR) uyarınca aydınlatma metnidir.</p>
 <ul>
-<li><strong>Hangi veri, hangi amaçla:</strong> Oyun ilerlemesi yalnızca cihazınızda tutulur, bize gönderilmez. Reklam gösterimi için Google AdMob; reklam kimliği, cihaz/uygulama bilgisi, yaklaşık konum (IP'den) ve reklam etkileşimlerini işler. Amaç reklam göstermek, ölçmek ve kötüye kullanımı önlemektir. Google Analytics for Firebase; oyun içi olayları, uygulama örneği ve reklam kimliğini, cihaz bilgisini ve yaklaşık konumu oyunu geliştirmek amacıyla toplu istatistik olarak işler. Google Play Oyunlar ve Apple Game Center; oyuncu adınızı, profil resminizi, başarımlarınızı ve bitirdiğiniz bölüm sayısını başarım ve sıralama göstermek amacıyla işler (bkz. 4. bölüm). Uygulama içi satın almaların ödemesini Google Play veya App Store işler (bkz. 5. bölüm).</li>
-<li><strong>Hukuki sebep:</strong> AB/İngiltere'de kişiselleştirilmiş reklam için açık rızanız (onay formu); diğer işlemler için meşru menfaat ve sözleşmenin ifası (ücretsiz uygulamanın reklamla sunulması).</li>
-<li><strong>Yurt dışına aktarım:</strong> Reklam, kullanım istatistiği ve başarım/sıralama verileri Google LLC (iPhone'da Game Center verileri Apple) tarafından ABD dahil yurt dışındaki sunucularda işlenir. Google'ın uygulamaları: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</li>
+<li><strong>Hangi veri, hangi amaçla:</strong> Oyun ilerlemesi yalnızca cihazınızda tutulur, bize gönderilmez. Reklam gösterimi için Google AdMob; reklam kimliği, cihaz/uygulama bilgisi, yaklaşık konum (IP'den) ve reklam etkileşimlerini işler. Amaç reklam göstermek, ölçmek ve kötüye kullanımı önlemektir. Google Analytics for Firebase; oyun içi olayları, uygulama örneği ve reklam kimliğini, cihaz bilgisini ve yaklaşık konumu oyunu geliştirmek amacıyla toplu istatistik olarak işler. Firebase Crashlytics; çökme kaydını, cihaz bilgisini ve rastgele kurulum kimliğini hataları düzeltmek amacıyla işler. Google Play Oyunlar ve Apple Game Center; oyuncu adınızı, profil resminizi, başarımlarınızı ve bitirdiğiniz bölüm sayısını başarım ve sıralama göstermek amacıyla işler (bkz. 4. bölüm). Uygulama içi satın almaların ödemesini Google Play veya App Store işler (bkz. 5. bölüm).</li>
+<li><strong>Hukuki sebep:</strong> AB/İngiltere'de kişiselleştirilmiş reklam, kullanım istatistikleri ve çökme raporları için açık rızanız (onay formu); diğer işlemler için meşru menfaat ve sözleşmenin ifası (ücretsiz uygulamanın reklamla sunulması).</li>
+<li><strong>Yurt dışına aktarım:</strong> Reklam, kullanım istatistiği, çökme raporu ve başarım/sıralama verileri Google LLC (iPhone'da Game Center verileri Apple) tarafından ABD dahil yurt dışındaki sunucularda işlenir. Google'ın uygulamaları: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</li>
 <li><strong>Rızanızı yönetme:</strong> Oyun içinde <em>Ayarlar → Gizlilik ayarları</em> ile onayınızı değiştirebilirsiniz (gösterildiği bölgelerde). Android <em>Ayarlar → Google → Reklamlar</em> bölümünden reklam kimliğini silebilir veya sıfırlayabilirsiniz; Android Privacy Sandbox (Topics/Attribution) ayarları da aynı yerdedir. iPhone'da <em>Ayarlar → Gizlilik ve Güvenlik → Takip</em> bölümünden takip iznini kapatabilirsiniz.</li>
 <li><strong>Haklarınız (KVKK m.11, GDPR m.15-22):</strong> Verinizin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltme, silme, itiraz etme ve zarar halinde giderim talep etme. Bizde size ait veri bulunmadığından, reklam verileri için talebinizi Google'a da iletebilirsiniz. Başvurular için aşağıdaki e-posta adresine yazabilirsiniz; 30 gün içinde yanıt verilir. Kişisel Verileri Koruma Kurumu'na veya bulunduğunuz ülkenin veri koruma otoritesine şikâyet hakkınız saklıdır.</li>
 </ul>
@@ -81,12 +83,12 @@
 <hr>
 
 <h1>Kelime Çarkı – Privacy Policy</h1>
-<p class="muted">Last updated: December 23, 2026</p>
+<p class="muted">Last updated: December 24, 2026</p>
 
 <p>This policy explains how the Android and iOS (iPhone) game <strong>Kelime Çarkı</strong> (the "App") handles data.</p>
 
 <h2>1. Data we collect</h2>
-<p>The App also works without an internet connection; a connection is used for ads, leaderboards and achievements. As the developer, we have no servers of our own and do not ask for or collect personal details such as your name or e-mail. Only anonymous usage statistics are collected to improve the game (see section 3). Your game progress (level, coins, settings) is stored only on your device and is deleted when you uninstall the App.</p>
+<p>The App also works without an internet connection; a connection is used for ads, leaderboards and achievements. As the developer, we have no servers of our own and do not ask for or collect personal details such as your name or e-mail. Only anonymous usage statistics and crash reports are collected to improve the game (see section 3). Your game progress (level, coins, settings) is stored only on your device and is deleted when you uninstall the App.</p>
 
 <h2>2. Advertising (Google AdMob)</h2>
 <p>The App is free and supported by Google AdMob ads. When an internet connection is available, the Google Mobile Ads SDK may collect the following data to serve and measure ads and to prevent fraud:</p>
@@ -99,14 +101,16 @@
 <p>Users in the European Economic Area, the UK and Switzerland are asked for consent to personalized ads when the App starts and can change their choice at any time in <em>Settings → Privacy settings</em>. You can reset or delete your advertising ID in your Android settings.</p>
 <p><strong>iOS:</strong> before accessing the advertising identifier (IDFA), the App asks for your permission with Apple's App Tracking Transparency (ATT) prompt. If you decline, the IDFA is not used and non-personalized ads are shown; the game works the same. You can change this at any time in iPhone <em>Settings → Privacy &amp; Security → Tracking</em>.</p>
 
-<h2>3. Usage statistics (Google Analytics for Firebase)</h2>
+<h2>3. Usage statistics and crash reports (Firebase)</h2>
 <p>The App uses Google Analytics for Firebase to see which levels are hard and where players stop playing. Data collected:</p>
 <ul>
-  <li>In-game events: level start and end, level reached, tutorial completion, hint use, Proverbs and Idioms level start and end, Daily Puzzle start and finish (time and hint count), viewing word meanings and the word list ("Sözlüğüm"), rewarded ads watched, interstitial ads being opened and closed, ads that fail to load, the estimated revenue of an ad shown, levels played without internet, time spent on a level and leaving it unfinished, starting from the home screen, the result of the notification permission, in-app purchases (product and price)</li>
+  <li>In-game events: level start and end, level reached, tutorial completion, hint use, Proverbs and Idioms level start and end, Daily Puzzle start and finish (time and hint count), viewing word meanings and the word list ("Sözlüğüm"), rewarded ads watched, interstitial ads being opened and closed, ads being requested or failing to load, the estimated revenue of an ad shown, levels played without internet, time spent on a level and leaving it unfinished, starting from the home screen, the result of the notification permission, the rating request, the card for our other games being shown or tapped, in-app purchases (product, price and result)</li>
   <li>First open, sessions and app removal</li>
   <li>App instance ID, advertising ID, device model, OS version, language and approximate location (country/city) derived from the IP address</li>
 </ul>
 <p>This data is not linked to your name or e-mail, is only viewed as aggregate statistics, and data sharing with Google for its products or advertising is turned off. It is processed by Google: <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a>.</p>
+<p><strong>Crash reports (Firebase Crashlytics):</strong> If the game crashes or an unexpected error occurs, a report is sent so that we can find and fix the cause. It contains the technical record and time of the error, the game version, device model, OS version, free memory and storage, and randomly generated installation identifiers; it does not contain your name, e-mail or game progress. Google keeps these reports for 90 days before starting to delete them.</p>
+<p><strong>Your consent:</strong> In the European Economic Area, the UK and Switzerland, usage statistics and crash reports are collected only if you allow it in the consent form; before you answer, Firebase may record only the first open and the session. In other countries they are collected by default.</p>
 <p>Game settings such as ad frequency and the timing of the rating request are fetched with Firebase Remote Config, and two settings may be compared. For this, the app instance ID, app version, language, country and OS version are sent to Google.</p>
 
 <h2>4. Achievements and leaderboard (Google Play Games, Apple Game Center)</h2>
@@ -133,9 +137,9 @@
 <h2>7. Your rights (GDPR and Turkish KVKK)</h2>
 <p><strong>Data controller:</strong> Fevzi Furkan Tatlısu (individual developer), Kayseri, Türkiye.</p>
 <ul>
-<li><strong>What and why:</strong> Game progress stays on your device and is never sent to us. Google AdMob processes the advertising ID, device/app information, approximate location (from IP) and ad interactions to serve and measure ads and prevent fraud. Google Analytics for Firebase processes in-game events, the app instance and advertising IDs, device information and approximate location as aggregate statistics to improve the game. Google Play Games and Apple Game Center process your player name, avatar, achievements and completed level count to provide achievements and the leaderboard (see section 4). Payments for in-app purchases are processed by Google Play or the App Store (see section 5).</li>
-<li><strong>Legal basis:</strong> your consent for personalised ads in the EEA/UK (consent form); legitimate interest and contract performance (a free, ad-supported app) otherwise.</li>
-<li><strong>International transfers:</strong> ad, usage-statistics and achievement/leaderboard data is processed by Google LLC (Game Center data on iPhone by Apple), including in the United States. See <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</li>
+<li><strong>What and why:</strong> Game progress stays on your device and is never sent to us. Google AdMob processes the advertising ID, device/app information, approximate location (from IP) and ad interactions to serve and measure ads and prevent fraud. Google Analytics for Firebase processes in-game events, the app instance and advertising IDs, device information and approximate location as aggregate statistics to improve the game. Firebase Crashlytics processes the crash record, device information and a random installation identifier to fix errors. Google Play Games and Apple Game Center process your player name, avatar, achievements and completed level count to provide achievements and the leaderboard (see section 4). Payments for in-app purchases are processed by Google Play or the App Store (see section 5).</li>
+<li><strong>Legal basis:</strong> your consent for personalised ads, usage statistics and crash reports in the EEA/UK (consent form); legitimate interest and contract performance (a free, ad-supported app) otherwise.</li>
+<li><strong>International transfers:</strong> ad, usage-statistics, crash-report and achievement/leaderboard data is processed by Google LLC (Game Center data on iPhone by Apple), including in the United States. See <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</li>
 <li><strong>Managing consent:</strong> in the game via <em>Settings → Privacy options</em> (where shown); on Android via <em>Settings → Google → Ads</em> (delete/reset the advertising ID, Privacy Sandbox settings); on iPhone via <em>Settings → Privacy &amp; Security → Tracking</em>.</li>
 <li><strong>Your rights:</strong> access, rectification, erasure, objection, restriction and complaint to your data protection authority. Write to the e-mail below; we reply within 30 days.</li>
 </ul>
